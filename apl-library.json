@@ -1,0 +1,20 @@
+{
+  "name": "urlobject",
+  "package": "URLObject",
+  "version": "1.0.0",
+  "title": "مكتبة urlobject — مكتبة urlobject للغة APL للغة APL",
+  "description": "مكتبة urlobject للغة APL. كلمات عربية للغة APL تلف حزمة urlobject.",
+  "entry": "urlobject_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "URLObject"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urlobject"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urlobject"
+}
